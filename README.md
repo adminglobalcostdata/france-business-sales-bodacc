@@ -77,3 +77,13 @@ Business-sale prices and market analysis for French businesses, by sector and de
 
 ## Feedback
 Found an error or want a field added? Open an issue in this repository.
+
+## More open data APIs
+
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+
+Same theme:
+- [France Company 360 by SIREN: Contracts, BODACC](https://github.com/adminglobalcostdata/france-company-360-siren)
+- [France Company Creations and Radiations (BODACC)](https://github.com/adminglobalcostdata/france-company-registrations)
+- [France Business Sale Price Benchmarks by NAF and Dept](https://github.com/adminglobalcostdata/france-business-sale-price-benchmarks)
+- [France Business Aid Schemes (national, regional, EU)](https://github.com/adminglobalcostdata/france-business-aid-schemes)
